@@ -1,0 +1,54 @@
+Task 1
+• What I did: created a git hub repository to upload the project.
+
+
+Task 2
+• What I did: created my text file to store my api keys securely.
+
+
+Task 3
+• What I did: created my groq account and got my key for it. saved it in my api file
+
+
+Task 4
+• What I did: created my pine cone account and got my api key from it. saved it in my api file
+
+
+Task 5
+• What I did: created my cloude flair account. got my account id and token. saved it in my api file. also decided on the selected the model to use.
+
+
+Task 6
+• What I did: downloaded the notebook provided and saved a copy to my google drive. then renamed the copy and passed my model and all api keys in their respective place. 
+current chunk size = 500, overlap = 50
+
+• Settings or values used: api keys
+
+Task 7
+• What I did: ran all blocks one by one
+
+
+Task 8
+• What I did: wrote a prompt to shape the output of the chat bot
+
+
+Task 9
+• What I did: tried different chunk settings 
+
+
+Task 10
+• What I did: tried out the different chuck sizes and chunk over lap. recorded their outputs in my report.
+• Problems and fixes: question asked were not finding contex, so asked a different question with key words it could pick up on.
+
+
+Task 11
+• What I did: removed my api keys to secure the notebook before downloding
+
+Task 12
+• What I did: created this log file. even tho this sould have been the first task/ step....
+• Settings or values used: 
+• Problems and fixes: 
+• Result: 
+
+Task 13
+• What I did: pushed everything (except api key file) to github
