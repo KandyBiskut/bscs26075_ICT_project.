@@ -1,3 +1,4 @@
+                                                                 LAB 13
 Task 1
 • What I did: created a git hub repository to upload the project.
 
@@ -51,4 +52,48 @@ Task 12
 • Result: 
 
 Task 13
-• What I did: pushed everything (except api key file) to github
+• What I did: pushed everything (except api key file) to GitHub
+
+                                                                 LAB 14
+
+Task 1
+set up vs code by cloning files from git hub
+
+
+Task 2
+put main.py with the rest of the files and created index.html inside a new folder named public
+
+Task 3
+created .gitignore in root folder and added lines to it 
+
+Task 4
+Created the .env file and added api keys to it
+
+Task 5
+made requirements.txt and added the items to be installed in it
+
+Task 6
+added system prompt to the main.py
+
+Task 7
+started the server
+
+Task 8
+asked the caht bot 3 question to see its functionality. (it worked)
+
+Task 9
+the chat bot gave unwanted responses to malitious quistions in testing further. 
+saved responses in the results document
+
+Task 10
+improved the guard rail promt to block all unwanted prompts and let the wanted ones pass
+
+Task 11
+tested again and all checks passed. no malisious quistions answers while the actual ones were correctly answerd
+
+Task 12
+this log file updated
+
+Task 13
+uploaded to git hub
+
